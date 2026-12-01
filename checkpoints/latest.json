@@ -1,17 +1,18 @@
 {
   "format": "gnsis/trace-log-checkpoint/v1",
   "origin": "gnsis.studio/traces",
-  "tree_size": 58,
-  "root_hash": "9Mce6GKB/jEF6z6fd8jzd8LXAkfmcwBvapVrF9XruSE=",
-  "previous_tree_size": null,
-  "previous_root_hash": null,
-  "signed_at": "2026-12-01T02:13:38Z",
+  "tree_size": 103,
+  "root_hash": "w7gQpnrmEwD4YCbXVO2sqTH5sdgXI6u2IhrwpkjIKJs=",
+  "previous_tree_size": 58,
+  "previous_root_hash": "9Mce6GKB/jEF6z6fd8jzd8LXAkfmcwBvapVrF9XruSE=",
+  "signed_at": "2026-12-01T19:27:14Z",
   "verifier_key": "gnsis.studio/traces+9a075c94+AXjlyRnT7Xx/JY/zwTvPiY/DTDivHIhlpYgLZA8l5kXX",
   "frontier": [
-    "s42x/P4/rNItIrRrkcrJBMVzwrctHCFNVf2oxhplP2U=",
-    "I1nmj9WwmQz+KfsDdF+tgyiNopKx3EIaQ2J9akLGpaE=",
-    "XT3pj5HG4/QDA3MAUBWFrblyPiR6PUrR1tnoE1lRr5M=",
-    "qCr1oGPilTrMCSlysQZ+SHrcGphaD2dNTOW2IMk8b+o="
+    "qSw6taFgsY/EdGmj603JoPWi3G9oqjRt7SzHkOfQb2k=",
+    "PRkCz+5EEw30IBDLzWvreOmtyfVuqsqEj0WyE3LFfis=",
+    "GsgwgbS715KisI17yZYWlr83Ttnv/+2zqM+EBacWGbc=",
+    "GF4UoN8/st03zBA7KtIJYp+fkT9pQyCt8nobFPT+z9M=",
+    "/FWu+Dfk8aBPuwrV0rPGL17y8R6gyRmUVzhaOMhIsoA="
   ],
-  "checkpoint": "gnsis.studio/traces\n58\n9Mce6GKB/jEF6z6fd8jzd8LXAkfmcwBvapVrF9XruSE=\n\n\u2014 gnsis.studio/traces mgdclAZ7xiiFOPDiMRWrjX0pPyLHrJ+knqVespuU8wLRVIU+vgF9Py5IA94R3hshagdaQmPT/sXnH9jtHDI4y5APSAc=\n"
+  "checkpoint": "gnsis.studio/traces\n103\nw7gQpnrmEwD4YCbXVO2sqTH5sdgXI6u2IhrwpkjIKJs=\n\n\u2014 gnsis.studio/traces mgdclMLUo93v4+X4LKGxEsNGj0t31mNmpNHITqlBO76l5tl8fqDYg1Z/sEICoJFibVv8aKTURIQsowDGjFOzSb0gRQ4=\n"
 }
